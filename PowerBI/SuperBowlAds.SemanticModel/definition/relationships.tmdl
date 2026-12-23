@@ -1,0 +1,11 @@
+relationship bcfa89ba-69b8-53c1-b7ac-1ffce9de0e2c
+	fromColumn: Stars.Brand
+	toColumn: Brands.Brand
+
+relationship c7289737-7ce2-5d94-9db4-d373696c4740
+	fromColumn: Hours.Brand
+	toColumn: Brands.Brand
+
+relationship 19bf97a7-8129-5319-85e7-fd5750910a13
+	fromColumn: Days.Brand
+	toColumn: Brands.Brand

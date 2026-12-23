@@ -1,0 +1,75 @@
+/// Readers of each brand's page hour by hour, from 2 in the afternoon to 3 in the morning in New York.
+table Hours
+	lineageTag: 2c734bc5-09ed-52dc-8af0-c838271fadd2
+
+	/// The key to Brands.
+	column Brand
+		dataType: string
+		isHidden
+		lineageTag: a9a0fa5a-b8aa-5526-9a4c-72fd04a1f9d7
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = User
+
+	/// Start of the hour, New York time.
+	column Hour
+		dataType: dateTime
+		formatString: h:nn AM/PM
+		lineageTag: a06f6f78-20c8-5dce-8a64-a892d6a9296a
+		summarizeBy: none
+		sourceColumn: Hour
+
+		annotation SummarizationSetBy = User
+
+	/// Page views by people.
+	column Views
+		dataType: int64
+		formatString: #,0
+		lineageTag: 889494b5-0b5c-55bb-b52e-88f228efc422
+		summarizeBy: none
+		sourceColumn: Views
+
+		annotation SummarizationSetBy = User
+
+	/// What's usual for the page in that hour.
+	column Usual
+		dataType: double
+		formatString: #,0.0
+		lineageTag: cd59e144-2cdb-5b79-a0a4-d683254281f8
+		summarizeBy: none
+		sourceColumn: Usual
+
+		annotation SummarizationSetBy = User
+
+	/// 0 is the hour the ad ran in.
+	column 'Hours since the ad'
+		dataType: int64
+		formatString: 0
+		lineageTag: f544b2df-28e9-5588-89d6-002e8e7d9d48
+		summarizeBy: none
+		sourceColumn: Hours since the ad
+
+		annotation SummarizationSetBy = User
+
+	/// 0 is the busier of the ad's hour and the one after it.
+	column 'Hours since the best hour'
+		dataType: int64
+		formatString: \h\o\u\r\ +0;\h\o\u\r\ -0;\b\e\s\t\ \h\o\u\r
+		lineageTag: 9f8dea3e-aec1-5899-a641-4cf2651ef87a
+		summarizeBy: none
+		sourceColumn: Hours since the best hour
+
+		annotation SummarizationSetBy = User
+
+	partition Hours = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Hours.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Brand", type text}, {"Hour", type datetime}, {"Views", Int64.Type}, {"Usual", type number}, {"Hours since the ad", Int64.Type}, {"Hours since the best hour", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

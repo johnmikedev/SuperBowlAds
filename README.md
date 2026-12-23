@@ -38,9 +38,13 @@ There's one numbered file in `Sql/` for each question. `Code/Check.py` counts ev
 
 The page in `docs/` is the picture above, with every ad in it to press. `Code/MakePage.py` builds its data from the same files.
 
-## Report
+## The Power BI report
 
-The Power BI report is in `PowerBI/`.
+![The 17 ads whose stars gained over 5,000 readers, stars to the left and brands to the right, in Power BI](PowerBI/Screens/StarsAndBrands.png)
+
+Open `PowerBI/SuperBowlAds.pbix`, the data is inside. The first page puts the stars next to the brands that paid them, the second shows what each extra reader cost a brand, and the third how fast the readers left again. Point at a bar or a line for the numbers behind it.
+
+The same report is there as text files too, `SuperBowlAds.pbip`. For that one you have to change one line, `DataFolder` in `SuperBowlAds.SemanticModel/definition/expressions.tmdl`, to the folder where you keep `PowerBI/Data`.
 
 ## Sources and licences
 

@@ -1,0 +1,136 @@
+{
+  "name": "SuperBowlAds",
+  "dataColors": [
+    "#FFFFFF",
+    "#FFE14A",
+    "#A9CDB3",
+    "#DCEBDF",
+    "#4C9160",
+    "#7FB48D",
+    "#F2F7F3",
+    "#FFF0A5"
+  ],
+  "background": "#1D7232",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#FFE14A",
+  "textClasses": {
+    "title": {
+      "fontFace": "DIN",
+      "fontSize": 14,
+      "color": "#FFFFFF"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#FFFFFF"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#DCEBDF"
+    },
+    "callout": {
+      "fontFace": "DIN",
+      "fontSize": 28,
+      "color": "#FFFFFF"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "legend": [
+          {
+            "show": false
+          }
+        ],
+        "visualTooltip": [
+          {
+            "show": true,
+            "background": {
+              "solid": {
+                "color": "#0B3A1B"
+              }
+            },
+            "themedBackground": {
+              "solid": {
+                "color": "#0B3A1B"
+              }
+            },
+            "titleFontColor": {
+              "solid": {
+                "color": "#DCEBDF"
+              }
+            },
+            "themedTitleFontColor": {
+              "solid": {
+                "color": "#DCEBDF"
+              }
+            },
+            "valueFontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "themedValueFontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1D7232"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1D7232"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

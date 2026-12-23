@@ -1,0 +1,65 @@
+/// Readers of each brand's page day by day, two weeks before the game to four weeks after.
+table Days
+	lineageTag: ea1aa9ed-87e1-5fca-bae5-3240c1e143be
+
+	/// The key to Brands.
+	column Brand
+		dataType: string
+		isHidden
+		lineageTag: 2397a0bb-fd72-5bc5-a587-e583e9b1bd11
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = User
+
+	/// Wikimedia's day. It starts at 7 in the evening in New York.
+	column Date
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 803760f0-3b32-5b31-bd8c-40af4f0254e6
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	/// 0 is the 24 hours that began half an hour after kick-off.
+	column 'Days after the game'
+		dataType: int64
+		formatString: \d\a\y\ +0;\d\a\y\ -0;\t\h\e\ \g\a\m\e
+		lineageTag: 5aeb947c-07ef-5f3c-98a7-abccf33cf15e
+		summarizeBy: none
+		sourceColumn: Days after the game
+
+		annotation SummarizationSetBy = User
+
+	/// Page views by people.
+	column Views
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7d51bc5e-2754-5c5c-9217-85944e3b1687
+		summarizeBy: none
+		sourceColumn: Views
+
+		annotation SummarizationSetBy = User
+
+	/// A normal day for this page and weekday.
+	column Normal
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 461f1c86-d3c4-5496-854f-f0449351fe64
+		summarizeBy: none
+		sourceColumn: Normal
+
+		annotation SummarizationSetBy = User
+
+	partition Days = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Days.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Brand", type text}, {"Date", type date}, {"Days after the game", Int64.Type}, {"Views", Int64.Type}, {"Normal", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,218 @@
+table 'Key measures'
+	lineageTag: ecd2d501-3a78-59c1-aa1b-8a6051b5348b
+
+	/// Extra readers of the brand's page that night, from the hour of its ad to 3 in the morning.
+	measure 'Readers for the brand' =
+			CALCULATE ( SUM ( Hours[Views] ) - SUM ( Hours[Usual] ), Hours[Hours since the ad] >= 0 )
+		formatString: #,0
+		lineageTag: 3f3250ed-d6b7-527d-8ae8-f9d76238bfef
+
+	/// Extra readers of the pages of the stars in the ad, the same night.
+	measure 'Readers for the stars' =
+			SUM ( Stars[Extra readers] )
+		formatString: #,0
+		lineageTag: e87c17e3-e269-506a-ae73-864ec3aa5328
+
+	/// The same with a minus, so the bars of the stars run to the left.
+	measure 'Stars to the left' =
+			- [Readers for the stars]
+		formatString: #,0;#,0;0
+		lineageTag: de95f81f-2096-5d22-8dbd-694d9690cfbe
+
+	/// The one ad whose stars gained more than 40,000, drawn with its names inside the bar.
+	measure 'Long bar' =
+			IF ( [Readers for the stars] > 40000, [Stars to the left] )
+		formatString: #,0;#,0;0
+		lineageTag: 301e67a4-dc49-522e-92a2-96fb7d5109c1
+
+	/// All the other ads, with the names beside the bar.
+	measure 'Short bar' =
+			IF ( [Readers for the stars] <= 40000, [Stars to the left] )
+		formatString: #,0;#,0;0
+		lineageTag: d10fe4c7-e337-5253-9c41-1b835a26c884
+
+	/// Readers for the brand, with nothing drawn for a loss.
+	measure 'Bar for the brand' =
+			MAX ( 0, [Readers for the brand] )
+		formatString: #,0
+		lineageTag: 8db5f7fb-8434-52d0-93bf-5bb6bebee213
+
+	/// Readers for the stars for each reader of the brands that paid them.
+	measure 'Times as many' =
+			DIVIDE ( [Readers for the stars], [Readers for the brand] )
+		formatString: 0
+		lineageTag: 7946b1e9-d699-53b0-a57e-f685d547357a
+
+	/// The stars of an ad in short, with their readers.
+	measure 'Star names' =
+			VAR howmany = COUNTROWS ( Stars )
+			VAR topstar = CALCULATE ( SELECTEDVALUE ( Stars[Star] ), Stars[Place in the ad] = 1 )
+			VAR other = CALCULATE ( SELECTEDVALUE ( Stars[Star] ), Stars[Place in the ad] = 2 )
+			RETURN
+			    topstar
+			        & SWITCH ( TRUE (), howmany = 2, " and " & other, howmany > 2, " and " & howmany - 1 & " more", "" )
+			        & "  " & FORMAT ( [Readers for the stars], "#,0" )
+		lineageTag: ff0cb91c-7a8f-5bca-be43-9e8ee41b0053
+
+	/// The stars of the ad that brought its stars the most readers. Written on the longest bar.
+	measure 'Most looked up' =
+			VAR best = TOPN ( 1, FILTER ( VALUES ( Brands[Brand] ), NOT ISBLANK ( [Readers for the stars] ) ), [Readers for the stars], DESC )
+			RETURN
+			    CALCULATE ( [Star names], best )
+		lineageTag: a394c081-848b-5873-9710-19c5bd2bdea0
+
+	/// The brand with its readers.
+	measure 'Brand name' =
+			VAR readers = [Readers for the brand]
+			RETURN
+			    SELECTEDVALUE ( Brands[Brand] ) & "  " & IF ( readers <= 0, "none", FORMAT ( readers, "#,0" ) )
+		lineageTag: 6923c95a-31fa-52b7-af0b-051dfdeea839
+
+	/// Headline of Stars and brands.
+	measure 'Stars headline' =
+			"The stars gained " & FORMAT ( ROUND ( [Readers for the stars], -3 ), "#,0" ) & " readers that night. The brands that paid them gained " & FORMAT ( ROUND ( [Readers for the brand], -3 ), "#,0" )
+		lineageTag: cf86b12e-131f-5409-8704-9e24cabb8262
+
+	/// The lines under the headline of Stars and brands.
+	measure 'Stars text' =
+			VAR ads = VALUES ( Brands[Brand] )
+			VAR drawn = COUNTROWS ( FILTER ( ads, [Readers for the stars] >= 5000 ) )
+			VAR reversed = COUNTROWS ( FILTER ( ads, [Readers for the brand] > [Readers for the stars] ) )
+			RETURN
+			    "Extra readers on Wikipedia from the hour of each ad to 3 in the morning, for " & COUNTROWS ( ads ) & " ads. The " & drawn & " whose stars gained over 5,000 are drawn. In " & reversed & " of the others the brand gained more."
+		lineageTag: 83bb01f7-f19b-563c-a0ee-c618a1d677b9
+
+	/// All the stars of the ad with their readers, for the tooltips.
+	measure 'Every star' =
+			CONCATENATEX ( Stars, Stars[Star] & " " & FORMAT ( Stars[Extra readers], "#,0" ), ", ", Stars[Place in the ad] )
+		lineageTag: 1a286ff5-c281-59aa-adb5-0fa976ee5c37
+
+	/// Estimated price of the ads.
+	measure 'Money spent' =
+			SUM ( Brands[Price] )
+		formatString: \$#,0
+		lineageTag: 65c81a2e-4192-5eae-bb43-318ef7fe9798
+
+	/// Money spent for each extra reader of the brands. Empty for a brand without a clear lift.
+	measure 'Dollars for each reader' =
+			VAR readers = [Readers for the brand]
+			VAR alone = HASONEVALUE ( Brands[Brand] )
+			RETURN
+			    IF ( readers > 0 && ( NOT alone || SELECTEDVALUE ( Brands[Clear lift] ) = "Yes" ), DIVIDE ( [Money spent], readers ) )
+		formatString: \$#,0
+		lineageTag: bc332fa7-a521-51eb-ac62-a1da33565bb1
+
+	/// The brand and what each of its extra readers cost.
+	measure 'Price tag' =
+			SELECTEDVALUE ( Brands[Brand] ) & "  " & FORMAT ( [Dollars for each reader], "\$#,0" ) & IF ( SELECTEDVALUE ( Brands[Other news] ) <> "", " *" )
+		lineageTag: c021cf90-6a2e-580c-9f1c-8f45b08a29f7
+
+	/// Yellow, or pale if something else was bringing readers too.
+	measure 'Bar colour' =
+			IF ( SELECTEDVALUE ( Brands[Other news] ) <> "", "#A9CDB3", "#FFE14A" )
+		lineageTag: 164ad549-10f7-59cd-bbd7-c59f4c09a881
+
+	/// Brands with a page to measure.
+	measure 'Brands measured' =
+			CALCULATE ( COUNTROWS ( Brands ), KEEPFILTERS ( Brands[Page measured] = "Yes" ) )
+		formatString: 0
+		lineageTag: 180fd4fc-d3be-5b53-94b1-d5720bd63930
+
+	/// Dollars for each extra reader over every brand with a page in view, also those without a clear lift.
+	measure 'All brands together' =
+			DIVIDE ( CALCULATE ( [Money spent], REMOVEFILTERS ( Brands[Brand] ), REMOVEFILTERS ( Brands[Clear lift] ), Brands[Page measured] = "Yes" ), CALCULATE ( [Readers for the brand], REMOVEFILTERS ( Brands[Brand] ), REMOVEFILTERS ( Brands[Clear lift] ), Brands[Page measured] = "Yes" ) )
+		formatString: \$#,0
+		lineageTag: 16c86bf6-0eeb-5692-989f-c7c289819f80
+
+	/// Extra readers of the brand's page for each million dollars of its ad.
+	measure 'Readers for a million dollars' =
+			DIVIDE ( [Readers for the brand], [Money spent] / 1000000 )
+		formatString: #,0
+		lineageTag: 31d7e53f-c2f4-535f-9157-467873146c51
+
+	/// Headline of What a reader cost.
+	measure 'Cost headline' =
+			VAR star = CALCULATE ( [All brands together], Brands[Star in the ad] = "A star in the ad" )
+			VAR nostar = CALCULATE ( [All brands together], Brands[Star in the ad] = "No star named" )
+			RETURN
+			    [Brands measured] & " brands paid about " & FORMAT ( ROUND ( [All brands together], -2 ), "\$#,0" ) & " for each extra reader. The ones with a star paid " & IF ( star > nostar, "more", "less" )
+		lineageTag: e1925601-d199-59c0-92fa-dd3c84926544
+
+	/// The heading over each half of What a reader cost.
+	measure 'Price line' =
+			VAR price = FORMAT ( ROUND ( [All brands together], -2 ), "\$#,0" )
+			RETURN
+			    IF (
+			        SELECTEDVALUE ( Brands[Star in the ad] ) = "No star named",
+			        "Without one, " & price & " (" & [Brands measured] & " ads)",
+			        "With a star, " & price & " for each extra reader (" & [Brands measured] & " ads)"
+			    )
+		lineageTag: 5d313c7d-ba9a-58f6-a0bd-143303a27c64
+
+	/// Extra readers in an hour as a share of the brand's best hour.
+	measure 'Share of the best hour' =
+			VAR thishour = SUM ( Hours[Views] ) - SUM ( Hours[Usual] )
+			VAR best =
+			    CALCULATE (
+			        SUM ( Hours[Views] ) - SUM ( Hours[Usual] ),
+			        REMOVEFILTERS ( Hours ),
+			        VALUES ( Brands[Brand] ),
+			        Hours[Hours since the best hour] = 0
+			    )
+			RETURN
+			    IF ( NOT ISEMPTY ( Hours ), DIVIDE ( thishour, best ) )
+		formatString: 0%
+		lineageTag: 20ced042-c08e-51ab-8e2e-e8c8f2d28238
+
+	/// The middle one of the brands with a clear lift.
+	measure 'Middle brand, hour by hour' =
+			MEDIANX ( VALUES ( Brands[Brand] ), [Share of the best hour] )
+		formatString: 0%
+		lineageTag: 4b2ce96f-48c5-58f1-9b44-c31fe898d4c8
+
+	/// Readers above a normal day for the page.
+	measure 'Above a normal day' =
+			DIVIDE ( SUM ( Days[Views] ), SUM ( Days[Normal] ) ) - 1
+		formatString: 0%
+		lineageTag: c4753721-2d8a-5e66-ae2e-1da9c7ce8586
+
+	/// The middle brand each day, leaving out pages with fewer than 5 readers on a normal day.
+	measure 'Middle brand, day by day' =
+			MEDIANX ( FILTER ( VALUES ( Brands[Brand] ), CALCULATE ( SUM ( Days[Normal] ) ) >= 5 ), [Above a normal day] )
+		formatString: 0%
+		lineageTag: 2337266b-bc15-553d-a498-dd37a1c5eae4
+
+	/// Share of the lift the middle brand had lost an hour after its best hour.
+	measure 'Lost after an hour' =
+			1 - CALCULATE ( [Middle brand, hour by hour], Hours[Hours since the best hour] = 1, Brands[Clear lift] = "Yes" )
+		formatString: 0%
+		lineageTag: d0e291b0-521e-543f-93c0-0221bc3936b2
+
+	/// What the middle brand had left an hour after its best hour, in words.
+	measure 'Left after an hour' =
+			"the middle brand, " & FORMAT ( 1 - [Lost after an hour], "0%" ) & " left after one hour"
+		lineageTag: 691ceb73-c165-5f04-9512-4d907569b86b
+
+	/// Headline of How long it lasted.
+	measure 'Lasting headline' =
+			"After one hour the middle brand had lost " & FORMAT ( [Lost after an hour], "0%" ) & " of its lift. By Friday it was back to normal"
+		lineageTag: 4c3ad399-2136-5c04-9a79-669ae606a1cc
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: 05d8504e-6669-5f7c-8fda-896cb6fe0d54
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Key measures' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Value = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

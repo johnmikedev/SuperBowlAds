@@ -1,0 +1,17 @@
+/// Who looked up the brands and the stars on Wikipedia after their ads in the Super Bowl of 8 February 2026.
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Brands
+ref table Stars
+ref table Hours
+ref table Days
+ref table 'Key measures'
+

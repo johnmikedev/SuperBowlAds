@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.3.0/schema.json",
+  "name": "Cost",
+  "displayName": "What a reader cost",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#1D7232'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#1D7232'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "WithStar",
+      "target": "Headline",
+      "type": "NoFilter"
+    },
+    {
+      "source": "WithStar",
+      "target": "WithStarPrice",
+      "type": "NoFilter"
+    },
+    {
+      "source": "WithStar",
+      "target": "NoStarPrice",
+      "type": "NoFilter"
+    },
+    {
+      "source": "WithStar",
+      "target": "NoStar",
+      "type": "NoFilter"
+    },
+    {
+      "source": "NoStar",
+      "target": "Headline",
+      "type": "NoFilter"
+    },
+    {
+      "source": "NoStar",
+      "target": "WithStarPrice",
+      "type": "NoFilter"
+    },
+    {
+      "source": "NoStar",
+      "target": "NoStarPrice",
+      "type": "NoFilter"
+    },
+    {
+      "source": "NoStar",
+      "target": "WithStar",
+      "type": "NoFilter"
+    }
+  ]
+}

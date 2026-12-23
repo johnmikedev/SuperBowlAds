@@ -1,0 +1,126 @@
+/// One row for each brand: the 58 that bought time in the game, and 27 like them that didn't.
+table Brands
+	lineageTag: b6cb9450-c27b-5ce9-be9f-b689f20bd1b1
+
+	/// Name of the brand.
+	column Brand
+		dataType: string
+		isKey
+		lineageTag: 72b4853c-93fe-5e06-a409-49cedbff2d4e
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = User
+
+	/// With an ad or Without an ad.
+	column Kind
+		dataType: string
+		lineageTag: d8cb1b3a-86cc-5af6-b17a-5a1c01dc0b5c
+		summarizeBy: none
+		sourceColumn: Kind
+
+		annotation SummarizationSetBy = User
+
+	/// What the brand sells.
+	column Sold
+		dataType: string
+		lineageTag: 2b1402ad-8acf-5af4-9c21-ee68c848c9ac
+		summarizeBy: none
+		sourceColumn: Sold
+
+		annotation SummarizationSetBy = User
+
+	/// Quarter its first spot ran in.
+	column Quarter
+		dataType: string
+		lineageTag: ea5ebc92-ede1-504b-9e07-624550217c0b
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = User
+
+	/// Length of its spots together.
+	column Seconds
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b41abea-4e78-5a64-b846-8975a4dcba81
+		summarizeBy: none
+		sourceColumn: Seconds
+
+		annotation SummarizationSetBy = User
+
+	/// Estimated price in dollars, 8 million for each 30 seconds. The same published average for everybody.
+	column Price
+		dataType: int64
+		formatString: \$#,0
+		lineageTag: 88fc1a96-4c96-5817-a3dd-7ac736248659
+		summarizeBy: none
+		sourceColumn: Price
+
+		annotation SummarizationSetBy = User
+
+	/// A star in the ad, or No star named.
+	column 'Star in the ad'
+		dataType: string
+		lineageTag: c621096c-fd3a-5d91-bc6d-ef26c2cd60ba
+		summarizeBy: none
+		sourceColumn: Star in the ad
+
+		annotation SummarizationSetBy = User
+
+	/// Yes if the brand has a Wikipedia page to measure.
+	column 'Page measured'
+		dataType: string
+		lineageTag: bca60e3f-b61a-51a1-a194-4ac795e91985
+		summarizeBy: none
+		sourceColumn: Page measured
+
+		annotation SummarizationSetBy = User
+
+	/// Yes for the 33 ads where both the brand and a star who wasn't at the game can be measured.
+	column 'Stars compared'
+		dataType: string
+		lineageTag: 2a92cde9-1561-595a-837d-e575210b6229
+		summarizeBy: none
+		sourceColumn: Stars compared
+
+		annotation SummarizationSetBy = User
+
+	/// Yes if the stars of a compared ad gained over 5,000 readers together. Those are the ones drawn.
+	column 'Stars over 5,000'
+		dataType: string
+		lineageTag: 9a1b8dd2-75b9-5ab8-8eb4-41ae4af9564a
+		summarizeBy: none
+		sourceColumn: Stars over 5,000
+
+		annotation SummarizationSetBy = User
+
+	/// Yes if the night brought at least double the usual readers.
+	column 'Clear lift'
+		dataType: string
+		lineageTag: 560211e9-8274-5fcd-9d36-beae6b6260c7
+		summarizeBy: none
+		sourceColumn: Clear lift
+
+		annotation SummarizationSetBy = User
+
+	/// What else was bringing readers to the page, if anything.
+	column 'Other news'
+		dataType: string
+		lineageTag: 3b9147b8-42ff-5ad3-9e95-4ae1bdf09ae3
+		summarizeBy: none
+		sourceColumn: Other news
+
+		annotation SummarizationSetBy = User
+
+	partition Brands = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Brands.csv"), [Delimiter = ",", Columns = 12, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Brand", type text}, {"Kind", type text}, {"Sold", type text}, {"Quarter", type text}, {"Seconds", Int64.Type}, {"Price", Int64.Type}, {"Star in the ad", type text}, {"Page measured", type text}, {"Stars compared", type text}, {"Stars over 5,000", type text}, {"Clear lift", type text}, {"Other news", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
