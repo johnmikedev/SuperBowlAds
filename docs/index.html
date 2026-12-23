@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who people looked up on Super Bowl night</title>
+<meta name="description" content="Brands paid about $8 million for 30 seconds of the 2026 Super Bowl. That night people looked up the stars. Every star and brand, painted on the field in proportion to its extra Wikipedia readers.">
+<meta property="og:title" content="Who people looked up on Super Bowl night">
+<meta property="og:image" content="Cover.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="Icon.svg" type="image/svg+xml">
+<link rel="preload" href="Fonts/AnybodyBlack.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Fonts/AnybodyText.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="Page.css">
+<script>
+// ?embed is the first screen only, for a frame on another page. #film and #cover are the picture by itself.
+document.documentElement.className = [/[?&]embed\b/.test(location.search) && "embed", location.hash === "#film" && "bare film", location.hash === "#cover" && "bare cover"].filter(Boolean).join(" ");
+</script>
+</head>
+<body>
+<div class="first" id="first">
+  <header>
+    <h1><span>Brands paid about <i data-say="price">$8 million</i> for 30 seconds of the Super Bowl.</span> <span>People looked up the stars.</span></h1>
+    <p>Twice the paint is twice the extra Wikipedia readers on 8 February 2026. <b class="white">White</b> is the stars, <b class="yellow">yellow</b> the brands, <i data-say="ratio">sixteen</i> to one. This counts attention and not sales. The price is the same published average for all.</p>
+  </header>
+
+  <section class="stage" id="stage" aria-label="The field">
+    <div class="sheet" id="sheet">
+      <canvas id="grass" role="img" aria-label="A football field with the names of the people and brands in 33 Super Bowl ads painted on it, row by row from kick-off. The stars' names are huge and most brands' names are specks. Every number is in the list below."></canvas>
+      <noscript><img src="Cover.jpg" alt="The names of the stars and brands in 33 Super Bowl ads, painted on a football field in proportion to their extra Wikipedia readers"></noscript>
+      <div class="hits" id="hits" role="group" aria-label="The ads in the order they ran. Arrow keys move along the clock, Enter opens one."></div>
+    </div>
+    <div class="lens" id="lens" hidden>
+      <button type="button" id="whole">Whole field</button>
+      <button type="button" id="near">Zoom in on the brand</button>
+    </div>
+  </section>
+
+  <div class="score" id="score">
+    <p class="clock"><b id="clock">6:30 pm</b><span id="quarter">Kick-off</span></p>
+    <p class="stars"><span id="starsWho">The stars</span><b id="starsGot">0</b></p>
+    <p class="brands"><span id="brandWho">The brands</span><b id="brandGot">0</b></p>
+  </div>
+
+  <section class="panel" id="panel" aria-label="The ad you picked" hidden></section>
+
+  <div class="tools" id="tools">
+    <div class="find">
+      <label for="find">Press or find a name</label>
+      <input id="find" type="text" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <ul id="found" role="listbox" aria-label="Brands and stars" hidden></ul>
+    </div>
+    <button type="button" id="play">Play the night</button>
+  </div>
+</div>
+
+<main>
+  <h2>Every ad, in the order they ran</h2>
+  <p>Extra readers are what a page got from the hour of the ad until 3 am in New York, minus what it usually gets in those hours. Press a brand to see it hour by hour.</p>
+  <div class="wide" tabindex="0" role="region" aria-label="List of every ad"><table id="list"></table></div>
+
+  <h2>What this can't tell you</h2>
+  <div class="notes" id="notes"></div>
+</main>
+<script src="Night.js"></script>
+<script src="Field.js"></script>
+<script src="Page.js"></script>
+</body>
+</html>

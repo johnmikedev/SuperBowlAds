@@ -1,0 +1,87 @@
+Brand,Kind,AugustBefore,AugustAfter,AugustPercent,DecemberBefore,DecemberAfter,DecemberPercent,DecemberPhonePercent,MiddleNoAdBrandAugust,MiddleNoAdBrandDecember,WeekBeforeGameTimesNormal,Verdict
+OpenAI Codex,brand,154.0,313.0,103,158.0,384.0,143,130,-27,-34,3.1,"more readers, but it was climbing before the game"
+Claude,brand,2464.0,5131.0,108,2898.0,6704.0,131,169,-27,-34,3.2,"more readers, but it was climbing before the game"
+Salesforce and Slack,brand,2914.0,2145.0,-26,2673.0,4680.0,75,-30,-27,-34,1.2,"more desktop views, no more phone views"
+Wegovy,brand,24.0,21.0,-13,14.0,17.0,21,25,-27,-34,2.3,"more readers, but it was climbing before the game"
+Rocket Mortgage and Redfin,brand,434.0,279.0,-36,312.0,344.0,10,-34,-27,-34,1.2,"more desktop views, no more phone views"
+Svedka,brand,53.0,67.0,26,63.0,65.0,3,17,-27,-34,1.6,"more readers, but it was climbing before the game"
+He Gets Us,brand,155.0,46.0,-70,64.0,66.0,3,-19,-27,-34,3.0,"more desktop views, no more phone views"
+Pokémon,brand,3879.0,3740.0,-4,3508.0,3104.0,-12,-20,-27,-34,1.1,no more readers than last December
+Liquid Death,brand,887.0,664.0,-25,418.0,369.0,-12,-15,-27,-34,1.1,no more readers than last December
+Dunkin',brand,1189.0,864.0,-27,889.0,771.0,-13,-4,-27,-34,1.1,no more readers than last December
+Universal Orlando,brand,412.0,342.0,-17,347.0,293.0,-16,-29,-27,-34,1.0,no more readers than last December
+Blue Square Alliance,brand,19.0,92.0,384,112.0,93.0,-17,-9,-27,-34,2.5,no more readers than last December
+Ritz,brand,233.0,220.0,-6,251.0,204.0,-19,-22,-27,-34,0.9,no more readers than last December
+Kinder Bueno,brand,268.0,259.0,-3,248.0,188.0,-24,-27,-27,-34,1.2,no more readers than last December
+Ro,brand,141.0,179.0,27,184.0,137.0,-26,-23,-27,-34,1.9,no more readers than last December
+Pringles,brand,789.0,732.0,-7,794.0,588.0,-26,-27,-27,-34,1.0,no more readers than last December
+Volkswagen,brand,2139.0,1859.0,-13,1904.0,1385.0,-27,-28,-27,-34,1.0,no more readers than last December
+Boehringer Ingelheim,brand,395.0,294.0,-26,349.0,253.0,-28,-26,-27,-34,1.1,no more readers than last December
+Bosch,brand,1155.0,905.0,-22,989.0,691.0,-30,-31,-27,-34,1.3,no more readers than last December
+Pepsi Zero Sugar,brand,520.0,352.0,-32,303.0,211.0,-30,-34,-27,-34,1.3,no more readers than last December
+Fanatics Sportsbook,brand,460.0,401.0,-13,511.0,353.0,-31,-33,-27,-34,1.9,no more readers than last December
+Bud Light,brand,124.0,84.0,-32,86.0,59.0,-31,-35,-27,-34,1.4,no more readers than last December
+Nerds,brand,288.0,223.0,-23,278.0,189.0,-32,-29,-27,-34,1.0,no more readers than last December
+Oakley Meta,brand,638.0,825.0,29,822.0,556.0,-32,-38,-27,-34,0.9,no more readers than last December
+Toyota,brand,3704.0,2502.0,-32,3119.0,2087.0,-33,-34,-27,-34,1.0,no more readers than last December
+Levi's,brand,988.0,676.0,-32,872.0,577.0,-34,-41,-27,-34,1.0,no more readers than last December
+Grubhub,brand,247.0,224.0,-9,280.0,185.0,-34,-27,-27,-34,1.0,no more readers than last December
+State Farm,brand,485.0,391.0,-19,420.0,273.0,-35,-35,-27,-34,1.4,no more readers than last December
+Hellmann's,brand,302.0,280.0,-7,258.0,167.0,-35,-34,-27,-34,1.1,no more readers than last December
+TurboTax,brand,84.0,64.0,-24,107.0,68.0,-36,-51,-27,-34,3.7,no more readers than last December
+Wix,brand,707.0,610.0,-14,804.0,508.0,-37,-38,-27,-34,1.0,no more readers than last December
+Uber Eats,brand,461.0,252.0,-45,349.0,212.0,-39,-42,-27,-34,0.9,no more readers than last December
+Budweiser,brand,1133.0,812.0,-28,828.0,501.0,-39,-34,-27,-34,1.2,no more readers than last December
+Squarespace,brand,265.0,289.0,9,203.0,122.0,-40,-32,-27,-34,1.3,no more readers than last December
+Instacart,brand,460.0,334.0,-27,467.0,280.0,-40,-34,-27,-34,1.5,no more readers than last December
+Amazon Alexa,brand,577.0,526.0,-9,585.0,350.0,-40,-45,-27,-34,1.0,no more readers than last December
+Lay's,brand,876.0,578.0,-34,713.0,421.0,-41,-43,-27,-34,1.0,no more readers than last December
+Novartis,brand,801.0,519.0,-35,693.0,404.0,-42,-39,-27,-34,1.1,no more readers than last December
+Google Gemini,brand,1414.0,2126.0,50,3509.0,2042.0,-42,-56,-27,-34,1.0,no more readers than last December
+Xfinity,brand,645.0,484.0,-25,539.0,309.0,-43,-31,-27,-34,1.2,no more readers than last December
+Ring,brand,545.0,348.0,-36,465.0,265.0,-43,-49,-27,-34,1.0,no more readers than last December
+Hims & Hers,brand,529.0,215.0,-59,271.0,154.0,-43,-41,-27,-34,2.9,no more readers than last December
+Poppi,brand,549.0,412.0,-25,373.0,209.0,-44,-45,-27,-34,1.4,no more readers than last December
+Red Bull,brand,2980.0,2007.0,-33,2719.0,1478.0,-46,-47,-27,-34,1.0,no more readers than last December
+T-Mobile,brand,1449.0,908.0,-37,1130.0,596.0,-47,-44,-27,-34,0.9,no more readers than last December
+Coinbase,brand,1276.0,386.0,-70,795.0,419.0,-47,-48,-27,-34,1.2,no more readers than last December
+Dove,brand,346.0,235.0,-32,341.0,179.0,-48,-59,-27,-34,1.3,no more readers than last December
+Homes.com,brand,75.0,37.0,-51,49.0,25.0,-49,-35,-27,-34,1.3,no more readers than last December
+DraftKings,brand,439.0,299.0,-32,503.0,243.0,-52,-53,-27,-34,0.9,no more readers than last December
+Michelob Ultra,brand,20.0,102.0,410,86.0,41.0,-52,-48,-27,-34,0.9,no more readers than last December
+WeatherTech,brand,54.0,47.0,-13,108.0,51.0,-53,-63,-27,-34,0.9,no more readers than last December
+Microsoft Copilot,brand,2083.0,1085.0,-48,1963.0,840.0,-57,-59,-27,-34,0.9,no more readers than last December
+Cadillac F1,brand,1392.0,510.0,-63,2184.0,629.0,-71,-77,-27,-34,1.1,no more readers than last December
+ai.com,brand,0.0,0.0,,0.0,1.0,,,-27,-34,20.0,
+Project Hail Mary,film,2735.0,25760.0,842,3065.0,12272.0,300,344,-27,-34,1.6,"more readers, but it was climbing before the game"
+The Adventures of Cliff Booth,film,3558.0,5409.0,52,3743.0,14259.0,281,289,-27,-34,1.0,more readers
+Minions & Monsters,film,122.0,12594.0,10223,1360.0,1987.0,46,71,-27,-34,1.6,"more readers, but it was climbing before the game"
+The Mandalorian and Grogu,film,2671.0,6702.0,151,2562.0,3285.0,28,44,-27,-34,1.1,more readers
+The Super Mario Galaxy Movie,film,33.0,6621.0,19964,4010.0,4379.0,9,25,-27,-34,1.4,more readers
+Zillow,no ad,463.0,510.0,10,381.0,597.0,57,80,-27,-34,1.2,more readers
+Mistral,no ad,798.0,867.0,9,984.0,1098.0,12,26,-27,-34,1.3,more readers
+Progressive,no ad,356.0,196.0,-45,255.0,228.0,-11,36,-27,-34,0.9,no more readers than last December
+Taco Bell,no ad,1415.0,1124.0,-21,1155.0,1031.0,-11,-22,-27,-34,1.0,no more readers than last December
+Kraken,no ad,536.0,278.0,-48,396.0,353.0,-11,-36,-27,-34,1.1,no more readers than last December
+Old Spice,no ad,328.0,322.0,-2,312.0,264.0,-15,-15,-27,-34,0.9,no more readers than last December
+Allstate,no ad,313.0,234.0,-25,260.0,207.0,-20,-18,-27,-34,1.1,no more readers than last December
+Walt Disney World,no ad,2015.0,1581.0,-22,1728.0,1309.0,-24,-28,-27,-34,1.3,no more readers than last December
+Honda,no ad,2231.0,1498.0,-33,1826.0,1307.0,-28,-31,-27,-34,1.0,no more readers than last December
+Coors Light,no ad,235.0,171.0,-27,153.0,106.0,-31,-33,-27,-34,1.2,no more readers than last December
+Wrangler,no ad,303.0,221.0,-27,304.0,205.0,-33,-34,-27,-34,0.8,no more readers than last December
+Snickers,no ad,661.0,493.0,-25,568.0,380.0,-33,-32,-27,-34,1.0,no more readers than last December
+Robinhood,no ad,920.0,559.0,-39,764.0,509.0,-33,-19,-27,-34,1.0,no more readers than last December
+Verizon,no ad,1190.0,1024.0,-14,1108.0,728.0,-34,-39,-27,-34,0.9,no more readers than last December
+Doritos,no ad,768.0,547.0,-29,679.0,438.0,-35,-42,-27,-34,1.1,no more readers than last December
+Heineken,no ad,773.0,573.0,-26,524.0,336.0,-36,-40,-27,-34,0.8,no more readers than last December
+Noom,no ad,95.0,45.0,-53,58.0,37.0,-36,0,-27,-34,1.0,no more readers than last December
+Shopify,no ad,1131.0,918.0,-19,1110.0,693.0,-38,-43,-27,-34,1.0,no more readers than last December
+Coca-Cola,no ad,4403.0,2988.0,-32,3907.0,2438.0,-38,-42,-27,-34,1.0,no more readers than last December
+Hyundai,no ad,2018.0,1414.0,-30,1670.0,1027.0,-39,-45,-27,-34,1.1,no more readers than last December
+Airbnb,no ad,2220.0,1278.0,-42,1621.0,973.0,-40,-38,-27,-34,0.9,no more readers than last December
+Monster Energy,no ad,1434.0,1325.0,-8,1403.0,815.0,-42,-43,-27,-34,1.1,no more readers than last December
+GoDaddy,no ad,620.0,377.0,-39,504.0,279.0,-45,-41,-27,-34,1.2,no more readers than last December
+Pfizer,no ad,1065.0,709.0,-33,893.0,469.0,-47,-47,-27,-34,1.0,no more readers than last December
+AT&T,no ad,1853.0,1355.0,-27,2030.0,1053.0,-48,-48,-27,-34,0.8,no more readers than last December
+Perplexity,no ad,11885.0,2243.0,-81,5213.0,1881.0,-64,-67,-27,-34,0.8,no more readers than last December
+Audi F1,no ad,696.0,404.0,-42,1897.0,457.0,-76,-75,-27,-34,0.8,no more readers than last December

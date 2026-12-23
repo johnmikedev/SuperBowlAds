@@ -1,0 +1,68 @@
+Order,TimeNewYork,TimeUtc,Quarter,Brand,Kind,AdTitle,Seconds,Source
+1,18:46,2026-02-08 23:46,Q1,State Farm,brand,Stop Livin' on a Prayer,60,https://www.edo.com/feature/super-bowl-2026
+2,18:47,2026-02-08 23:47,Q1,Toyota,brand,Where Dreams Began,30,https://www.edo.com/feature/super-bowl-2026
+3,18:47,2026-02-08 23:47,Q1,DraftKings,brand,Live-ish,30,https://www.edo.com/feature/super-bowl-2026
+4,18:56,2026-02-08 23:56,Q1,Instacart,brand,Bananas,30,https://www.edo.com/feature/super-bowl-2026
+5,18:56,2026-02-08 23:56,Q1,The Mandalorian and Grogu,film,The Mandalorian and Grogu,30,https://www.edo.com/feature/super-bowl-2026
+6,18:57,2026-02-08 23:57,Q1,Michelob Ultra,brand,The ULTRA Instructor,60,https://www.edo.com/feature/super-bowl-2026
+7,19:01,2026-02-09 00:01,Q1,Homes.com,brand,Can't Live There,30,https://www.edo.com/feature/super-bowl-2026
+8,19:02,2026-02-09 00:02,Q1,Wix,brand,The New Way To Create,30,https://www.edo.com/feature/super-bowl-2026
+9,19:02,2026-02-09 00:02,Q1,Ro,brand,Healthier On Ro,30,https://www.edo.com/feature/super-bowl-2026
+10,19:03,2026-02-09 00:03,Q1,OpenAI Codex,brand,You Can Just Build Things,60,https://www.edo.com/feature/super-bowl-2026
+11,19:07,2026-02-09 00:07,Q1,The Adventures of Cliff Booth,film,Untitled Film Teaser,60,https://www.edo.com/feature/super-bowl-2026
+12,19:08,2026-02-09 00:08,Q1,Liquid Death,brand,Stop Exploding,30,https://www.edo.com/feature/super-bowl-2026
+13,19:09,2026-02-09 00:09,Q1,Claude,brand,Can I Get a Six Pack Quickly?,30,https://www.edo.com/feature/super-bowl-2026
+14,19:16,2026-02-09 00:16,Q1,Lay's,brand,Last Harvest,60,https://www.edo.com/feature/super-bowl-2026
+15,19:17,2026-02-09 00:17,Q1,Oakley Meta,brand,Athletic Intelligence Is Here (Marshawn Lynch),30,https://www.edo.com/feature/super-bowl-2026
+16,19:17,2026-02-09 00:17,Q1,Squarespace,brand,Unavailable,30,https://www.edo.com/feature/super-bowl-2026
+17,19:18,2026-02-09 00:18,Q1,Minions & Monsters,film,Minions & Monsters,30,https://www.edo.com/feature/super-bowl-2026
+18,19:27,2026-02-09 00:27,Q2,T-Mobile,brand,Tell Me Why (T-Mobile's Version),60,https://www.edo.com/feature/super-bowl-2026
+19,19:28,2026-02-09 00:28,Q2,Pepsi Zero Sugar,brand,The Choice,30,https://www.edo.com/feature/super-bowl-2026
+20,19:28,2026-02-09 00:28,Q2,WeatherTech,brand,TaDa,30,https://www.edo.com/feature/super-bowl-2026
+21,19:33,2026-02-09 00:33,Q2,Rocket Mortgage and Redfin,brand,America Needs Neighbors Like You,60,https://www.edo.com/feature/super-bowl-2026
+22,19:34,2026-02-09 00:34,Q2,Dove,brand,The Game Is Ours,30,https://www.edo.com/feature/super-bowl-2026
+23,19:34,2026-02-09 00:34,Q2,Levi's,brand,Behind,30,https://www.edo.com/feature/super-bowl-2026
+24,19:35,2026-02-09 00:35,Q2,The Super Mario Galaxy Movie,film,The Super Mario Galaxy Movie,15,https://www.edo.com/feature/super-bowl-2026
+25,19:41,2026-02-09 00:41,Q2,Nerds,brand,Taste Buds,30,https://www.edo.com/feature/super-bowl-2026
+26,19:42,2026-02-09 00:42,Q2,Uber Eats,brand,Hungry for the Truth,60,https://www.edo.com/feature/super-bowl-2026
+27,19:43,2026-02-09 00:43,Q2,Bosch,brand,Just A Guy,30,https://www.edo.com/feature/super-bowl-2026
+28,19:50,2026-02-09 00:50,Q2,Microsoft Copilot,brand,Simplify Data with Copilot in Excel,30,https://www.edo.com/feature/super-bowl-2026
+29,19:51,2026-02-09 00:51,Q2,Blue Square Alliance,brand,Sticky Note,30,https://www.edo.com/feature/super-bowl-2026
+30,19:51,2026-02-09 00:51,Q2,Liquid I.V.,brand,Take a Look,30,https://www.edo.com/feature/super-bowl-2026
+31,19:54,2026-02-09 00:54,Q2,TurboTax,brand,The Expert: Rain,45,https://www.edo.com/feature/super-bowl-2026
+32,19:55,2026-02-09 00:55,Q2,Project Hail Mary,film,Project Hail Mary,30,https://www.edo.com/feature/super-bowl-2026
+33,19:56,2026-02-09 00:56,Q2,Universal Orlando,brand,Lil Bro,60,https://www.edo.com/feature/super-bowl-2026
+34,19:59,2026-02-09 00:59,Q2,Dunkin',brand,Good Will Dunkin',60,https://www.edo.com/feature/super-bowl-2026
+35,20:00,2026-02-09 01:00,Q2,Coinbase,brand,Everybody,60,https://www.edo.com/feature/super-bowl-2026
+36,20:01,2026-02-09 01:01,Q2,Kinder Bueno,brand,Yes Bueno 2026,30,https://www.edo.com/feature/super-bowl-2026
+37,20:15,2026-02-09 01:15,Halftime,Fanatics Sportsbook,brand,Bet on Kendall,30,https://www.edo.com/feature/super-bowl-2026
+38,20:15,2026-02-09 01:15,Halftime,Toyota,brand,Superhero Belt,30,https://www.edo.com/feature/super-bowl-2026
+39,20:16,2026-02-09 01:16,Halftime,Bud Light,brand,Keg,30,https://www.edo.com/feature/super-bowl-2026
+40,20:33,2026-02-09 01:33,Halftime,Svedka,brand,Shake Your Bots Off,30,https://www.edo.com/feature/super-bowl-2026
+41,20:33,2026-02-09 01:33,Halftime,Boehringer Ingelheim,brand,Mission - Detect the SOS,30,https://www.edo.com/feature/super-bowl-2026
+42,20:34,2026-02-09 01:34,Halftime,Genspark,brand,Take the Monday After the Super Bowl Off,30,https://www.edo.com/feature/super-bowl-2026
+43,20:34,2026-02-09 01:34,Halftime,MAHA Center,brand,Eat Real Food,30,https://www.edo.com/feature/super-bowl-2026
+44,20:35,2026-02-09 01:35,Halftime,Oakley Meta,brand,Athletic Intelligence Is Here (Spike Lee),30,https://www.edo.com/feature/super-bowl-2026
+45,20:54,2026-02-09 01:54,Q3,Google Gemini,brand,New Home,60,https://www.edo.com/feature/super-bowl-2026
+46,20:55,2026-02-09 01:55,Q3,Novartis,brand,Relax Your Tight End,60,https://www.edo.com/feature/super-bowl-2026
+47,21:00,2026-02-09 02:00,Q3,Pokémon,brand,What's Your Favorite?,60,https://www.edo.com/feature/super-bowl-2026
+48,21:01,2026-02-09 02:01,Q3,Poppi,brand,Vibes,30,https://www.edo.com/feature/super-bowl-2026
+49,21:02,2026-02-09 02:02,Q3,Volkswagen,brand,The Great Invitation: Drivers Wanted,30,https://www.edo.com/feature/super-bowl-2026
+50,21:06,2026-02-09 02:06,Q3,Pringles,brand,Pringleleo,30,https://www.edo.com/feature/super-bowl-2026
+51,21:07,2026-02-09 02:07,Q3,Ring,brand,Be a Hero in Your Neighborhood,30,https://www.edo.com/feature/super-bowl-2026
+52,21:08,2026-02-09 02:08,Q3,Budweiser,brand,American Icons,60,https://www.edo.com/feature/super-bowl-2026
+53,21:11,2026-02-09 02:11,Q3,Xfinity,brand,Jurassic Park... Works,60,https://www.edo.com/feature/super-bowl-2026
+54,21:12,2026-02-09 02:12,Q3,Ritz,brand,RITZ Island,30,https://www.edo.com/feature/super-bowl-2026
+55,21:13,2026-02-09 02:13,Q3,Grubhub,brand,The Feest,30,https://www.edo.com/feature/super-bowl-2026
+56,21:28,2026-02-09 02:28,Q4,Amazon Alexa,brand,Chris Hemsworth Thinks Alexa+ Is Scary Good,60,https://www.edo.com/feature/super-bowl-2026
+57,21:29,2026-02-09 02:29,Q4,Lay's,brand,The Lay's Challenge,30,https://www.edo.com/feature/super-bowl-2026
+58,21:30,2026-02-09 02:30,Q4,Salesforce and Slack,brand,Vault,30,https://www.edo.com/feature/super-bowl-2026
+59,21:37,2026-02-09 02:37,Q4,Cadillac F1,brand,The Mission Begins,30,https://www.edo.com/feature/super-bowl-2026
+60,21:37,2026-02-09 02:37,Q4,Genspark,brand,Take the Monday After the Super Bowl Off,30,https://www.edo.com/feature/super-bowl-2026
+61,21:38,2026-02-09 02:38,Q4,Red Bull,brand,Charlie,30,https://www.edo.com/feature/super-bowl-2026
+62,21:38,2026-02-09 02:38,Q4,Hellmann's,brand,Longform,30,https://www.edo.com/feature/super-bowl-2026
+63,21:53,2026-02-09 02:53,Q4,Wegovy,brand,A New Way,90,https://www.edo.com/feature/super-bowl-2026
+64,21:55,2026-02-09 02:55,Q4,ai.com,brand,Introducing ai.com,30,https://www.edo.com/feature/super-bowl-2026
+65,21:55,2026-02-09 02:55,Q4,Base44,brand,It's App to You,30,https://www.edo.com/feature/super-bowl-2026
+66,22:16,2026-02-09 03:16,Q4,He Gets Us,brand,Is There More to Life Than More?,60,https://www.edo.com/feature/super-bowl-2026
+67,22:17,2026-02-09 03:17,Q4,Hims & Hers,brand,Rich People Live Longer,60,https://www.edo.com/feature/super-bowl-2026

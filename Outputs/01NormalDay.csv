@@ -1,0 +1,87 @@
+Brand,Kind,NormalDay,NormalSunday,NormalMonday,LevelBeforeGame,RankByNormalDay
+Claude,brand,6040,4879,6330,2.15,1
+Pokémon,brand,4297,4297,4247,1.1,2
+Toyota,brand,3147,3067,3112,0.99,3
+Google Gemini,brand,2982,2827,3047,0.91,4
+Salesforce and Slack,brand,2920,2049,3121,1.17,5
+Red Bull,brand,2496,2563,2514,0.96,6
+Volkswagen,brand,1983,1958,2004,1.04,7
+Cadillac F1,brand,1814,1881,1737,1.16,8
+Microsoft Copilot,brand,1770,1230,2029,0.98,9
+Bosch,brand,1110,934,1163,1.06,10
+Budweiser,brand,1061,1162,985,1.19,11
+T-Mobile,brand,1036,889,1044,0.9,12
+Dunkin',brand,997,1030,1053,1.07,13
+Wix,brand,895,1283,1011,1.05,14
+Levi's,brand,891,956,898,0.96,15
+Coinbase,brand,844,647,883,1.11,16
+Lay's,brand,747,769,758,1.0,17
+Pringles,brand,729,724,742,0.94,18
+Oakley Meta,brand,680,696,706,0.88,19
+Novartis,brand,654,553,686,0.96,20
+Fanatics Sportsbook,brand,609,554,659,1.34,21
+Amazon Alexa,brand,584,585,587,0.97,22
+Instacart,brand,550,533,607,1.37,23
+Xfinity,brand,502,487,510,0.96,24
+Poppi,brand,476,501,472,0.99,25
+Ring,brand,471,427,510,0.94,26
+Liquid Death,brand,451,450,451,1.02,27
+TurboTax,brand,429,360,469,3.45,28
+Rocket Mortgage and Redfin,brand,423,320,444,1.18,29
+Pepsi Zero Sugar,brand,398,425,410,1.18,30
+State Farm,brand,392,340,407,0.96,31
+Universal Orlando,brand,370,369,399,0.97,32
+DraftKings,brand,366,428,381,0.72,33
+Boehringer Ingelheim,brand,358,257,394,1.04,34
+Uber Eats,brand,353,350,365,0.98,35
+Dove,brand,346,355,354,1.0,36
+Hims & Hers,brand,327,267,339,1.08,37
+Hellmann's,brand,303,313,292,1.13,38
+Grubhub,brand,286,277,307,1.05,39
+Ro,brand,285,285,298,1.44,40
+Kinder Bueno,brand,278,278,273,1.12,41
+Nerds,brand,277,276,290,0.99,42
+Ritz,brand,255,265,254,0.98,43
+Squarespace,brand,255,215,277,1.22,44
+OpenAI Codex,brand,205,169,205,1.3,45
+Blue Square Alliance,brand,137,169,176,1.51,46
+Bud Light,brand,105,122,108,1.14,47
+He Gets Us,brand,97,98,107,1.37,48
+Michelob Ultra,brand,75,85,74,0.9,49
+WeatherTech,brand,74,66,76,0.94,50
+Homes.com,brand,64,58,68,1.23,51
+Svedka,brand,58,60,57,1.0,52
+Wegovy,brand,43,41,52,2.17,53
+ai.com,brand,0,0,0,0.0,54
+The Super Mario Galaxy Movie,film,8278,8929,8558,1.62,1
+Project Hail Mary,film,4721,4968,4670,1.33,2
+The Adventures of Cliff Booth,film,4121,4612,3902,1.07,3
+The Mandalorian and Grogu,film,3041,3342,2902,1.09,4
+Minions & Monsters,film,2045,2114,1912,1.45,5
+Perplexity,no ad,4075,3514,4360,0.82,1
+Coca-Cola,no ad,3759,3841,3709,0.98,2
+Walt Disney World,no ad,2202,2278,2281,1.21,3
+Honda,no ad,1952,1984,1889,0.99,4
+AT&T,no ad,1748,1812,1850,0.87,5
+Hyundai,no ad,1712,1685,1779,1.0,6
+Monster Energy,no ad,1556,1498,1567,1.09,7
+Airbnb,no ad,1538,1411,1742,0.91,8
+Audi F1,no ad,1534,1609,1429,1.01,9
+Taco Bell,no ad,1171,1214,1192,0.98,10
+Mistral,no ad,1105,835,1194,1.32,11
+Shopify,no ad,1099,909,1204,1.0,12
+Verizon,no ad,1010,945,1047,0.93,13
+Pfizer,no ad,953,833,1025,1.03,14
+Doritos,no ad,713,729,714,0.97,15
+Robinhood,no ad,707,589,755,0.96,16
+Snickers,no ad,586,537,596,0.98,17
+GoDaddy,no ad,561,452,612,1.11,18
+Heineken,no ad,508,538,498,0.85,19
+Kraken,no ad,421,333,434,1.01,20
+Zillow,no ad,407,358,432,1.1,21
+Old Spice,no ad,284,301,292,0.9,23
+Allstate,no ad,284,254,299,1.03,22
+Progressive,no ad,273,237,295,0.98,24
+Wrangler,no ad,262,297,276,0.85,25
+Coors Light,no ad,152,175,140,0.93,26
+Noom,no ad,69,64,87,0.97,27
